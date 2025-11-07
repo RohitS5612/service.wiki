@@ -13,7 +13,6 @@ It provides powerful automation features while staying fully modular and easy to
 * Custom and random kick messages
 * Channel moderation: kick, ban, op, deop, voice, devoice, unban, chanmodes
 * Designed to manage **free-op** channels
-* Requires **Q CHANLEV +m** permissions
 * Messages support **mIRC color codes**
 * Supports multiple bot prefixes
 * Modular command system with per-module configuration
