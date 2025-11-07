@@ -177,20 +177,20 @@ If you downloaded a zip, re-download and overwrite the folder (back up your conf
 
 ```sh
 # Debian quick install (prereqs)
-`sudo apt update`
-`sudo apt install -y build-essential git tcl-dev tcllib zlib1g-dev libssl-dev dos2unix`
+sudo apt update
+sudo apt install -y build-essential git tcl-dev tcllib zlib1g-dev libssl-dev dos2unix
 
 # Build eggdrop (example)
-`wget https://example.com/eggdrop-X.Y.Z.tar.gz`
-`tar xzf eggdrop-X.Y.Z.tar.gz`
-`cd eggdrop-X.Y.Z`
-`./configure`
-`make`
-`sudo make install`
+wget https://example.com/eggdrop-X.Y.Z.tar.gz
+tar xzf eggdrop-X.Y.Z.tar.gz
+cd eggdrop-X.Y.Z
+./configure
+make
+sudo make install
 
 # Install Service into `scripts/`
-`cd /var/lib/eggdrop/scripts`
-`sudo -u eggdrop git clone https://github.com/norrchr/service.git service`
+cd /var/lib/eggdrop/scripts
+sudo -u eggdrop git clone https://github.com/norrchr/service.git service
 
 # Ensure config lines are correct, convert line endings if needed, `dos2unix scripts/service/commands.ini`, `scripts/service/service.ini`
 
