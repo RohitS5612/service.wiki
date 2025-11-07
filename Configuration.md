@@ -373,7 +373,7 @@ Safe to edit.
 
 ### Not Safe:
 
-* CHANLEV permission arrays
+* `CHANLEV` permission arrays
 * Permission flags
 * chanflags array
 * Internal Tcl control arrays
@@ -383,5 +383,5 @@ Safe to edit.
 
 # Final Notes
 
-Use caution when editing. Small mistakes in `.conf` can break the entire bot.
-When unsure, ask in **#homechan** or open an issue on the repository.
+Have caution when editing. Small mistakes in `.conf` can **break the entire bot.**
+When unsure, ask in **#r0t3n** on **Quakenet** or open an issue on the repository.
