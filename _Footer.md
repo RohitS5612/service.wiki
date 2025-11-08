@@ -1,0 +1,2 @@
+The code in this repository is licensed under the [MIT License](LICENSE) / [BSD 3-Clause License](LICENSE).  
+You may use, copy, modify, and distribute the code, **provided you give proper credit to the original author**.
