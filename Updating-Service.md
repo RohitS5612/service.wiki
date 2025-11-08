@@ -10,5 +10,5 @@ This may delete your config, so make sure to take a backup of your `service` dir
 
 ```
 cd ~/your/egggdrop/directory/scripts
-tar -czvf service.bak service/
+tar -czvf service.bak.tar.gz service/
 ```
